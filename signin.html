@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Just Recycling - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <i class="fas fa-recycle"></i> Not Just Recycling
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="aboutus.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <button class="btn-login">Sign In</button>
+                <button class="btn-signup">Sign Up</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="login-container">
+        <div class="login-header">
+            <div class="icon-circle">
+                <i class="fas fa-sync-alt"></i>
+            </div>
+            <h1>Welcome Back</h1>
+            <p>Sign in to your Not Just Recycling account</p>
+        </div>
+
+        <div class="login-card">
+            <h3>Sign In</h3>
+            <p class="subtitle">Enter your credentials to access your account</p>
+
+            <form>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="far fa-envelope"></i>
+                        <input type="email" placeholder="john@example.com">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="........">
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label><input type="checkbox"> Remember me</label>
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn-submit">Sign In</button>
+            </form>
+
+            <p class="footer-text">Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2 class="footer-logo"><i class="fas fa-recycle"></i> Not Just Recycling</h2>
+                <p>Together we can protect our planet through recycling and sustainability.</p>
+            </div>
+
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section contact">
+                <h3>Contact</h3>
+                <p>Email: info@notjustrecycling.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <style>
+        /* تنسيق الروابط داخل الناف بار */
+        .navbar nav a {
+            text-decoration: none;
+            color: #2c5e50;
+            /* اللون الأخضر الغامق الأساسي */
+            font-weight: 600;
+            margin: 0 15px;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        /* تأثير الـ Hover على الكلمة */
+        .navbar nav a:hover {
+            color: #3e8e7e;
+            /* درجة أخضر فاتحة قليلاً */
+        }
+
+        /* إنشاء الخط الأخضر تحت الرابط */
+        .navbar nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 50%;
+            background-color: #3e8e7e;
+            transition: all 0.3s ease-in-out;
+            transform: translateX(-50%);
+        }
+
+        /* تمدد الخط عند الوقوف بالماوس */
+        .navbar nav a:hover::after {
+            width: 100%;
+        }
+
+        /* تأثير إضافي للأزرار (Sign In & Sign Up) */
+        .navbar .btn-login,
+        .navbar .btn-signup {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .navbar .btn-login:hover {
+            background-color: #f0f0f0;
+            transform: translateY(-2px);
+        }
+
+        .navbar .btn-signup:hover {
+            background-color: #2c5e50;
+            /* يغمق عند الوقوف عليه */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+    </style>
+
+</body>
+
+</html>
